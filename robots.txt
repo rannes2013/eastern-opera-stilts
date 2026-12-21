@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rannes2013.github.io/eastern-opera-stilts/sitemap.xml
