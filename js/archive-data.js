@@ -1,3 +1,4 @@
+
 window.ARCHIVE=[
  {
   "id": "A001",
@@ -112,22 +113,6 @@ window.ARCHIVE=[
   "note": ""
  },
  {
-  "id": "A009",
-  "cat": "文物",
-  "type": "戲曲鞋履",
-  "title": "旗鞋(藍)",
-  "era": "",
-  "material": "藍緞鞋面，繡花紋，鑲鞋頭穗",
-  "maker": "",
-  "use": "「馬蹄底旗鞋」的右鞋，鞋底自下而上呈弧形，寬底、窄中，不利行走，卻能暗示穿著者身分顯貴，並考驗該行當的腳底功夫。",
-  "inst": "國立傳統藝術中心",
-  "img": "",
-  "src": "文化部典藏網",
-  "url": "https://collections.culture.tw/Object.aspx?SYSUID=17&RNO=MTEyMDA0MDcwMDhi",
-  "lic": "",
-  "note": "館藏編號：11200407008b；類別：器物類＼藝文品"
- },
- {
   "id": "B001",
   "cat": "影像",
   "type": "新聞報導（歷史老照片）",
@@ -169,7 +154,7 @@ window.ARCHIVE=[
   "maker": "主訪人：朱民玲、林秉諭",
   "use": "戴綺霞，1919年生於新加坡，七歲起習藝登臺，在上海、漢口、青島成名，戰後來臺發展；本工花旦，基本功繁複，能唱能打也能翻，亦曾反串小生、老生與武生。影片長度4分2秒，錄製地點為臺北市兆如老人安養護中心。",
   "inst": "國立傳統藝術中心",
-  "img": "",
+  "img": "images/archive/V001.jpg",
   "src": "國立傳統藝術中心傳藝影音",
   "url": "https://www.ncfta.gov.tw/News_Video_Content_imedia2.aspx?n=1857&s=84695",
   "lic": "",
